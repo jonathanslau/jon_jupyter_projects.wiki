@@ -1,0 +1,5 @@
+- rename this directory to `jon_jupyter_projects`
+- clean up archive folder
+- pull to desktop
+- set up f1 project as a notebook in this project
+- redeploy to heroku
